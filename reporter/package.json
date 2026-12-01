@@ -17,15 +17,15 @@
     "node": ">=22"
   },
   "dependencies": {
-    "viem": "^2.57.14"
+    "viem": "^2.58.8"
   },
   "devDependencies": {
     "@polkadot/api": "^17.0.2",
     "@polkadot/keyring": "^14.0.3",
-    "@safe-global/protocol-kit": "^8.0.11",
-    "@types/node": "^26.6.6",
+    "@safe-global/protocol-kit": "^8.0.12",
+    "@types/node": "^26.6.11",
     "tsx": "^4.23.15",
     "typescript": "^7.0.2",
-    "vitest": "^5.0.5"
+    "vitest": "^5.1.2"
   }
 }
